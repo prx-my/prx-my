@@ -1,5 +1,13 @@
 [
   {
+    "number": 1754,
+    "title": "self-host fonts and shrink images for faster mobile load",
+    "date": "2026-12-04",
+    "repo": "cve-lite-cli",
+    "owner": "OWASP",
+    "url": "https://github.com/OWASP/cve-lite-cli/pull/1754"
+  },
+  {
     "number": 1825,
     "title": "mark contributors' new issues `needs triage`",
     "date": "2026-11-27",
@@ -38,13 +46,5 @@
     "repo": "cve-lite-cli",
     "owner": "OWASP",
     "url": "https://github.com/OWASP/cve-lite-cli/pull/1715"
-  },
-  {
-    "number": 1674,
-    "title": "check pull requests against the contribution rules",
-    "date": "2026-11-17",
-    "repo": "cve-lite-cli",
-    "owner": "OWASP",
-    "url": "https://github.com/OWASP/cve-lite-cli/pull/1674"
   }
 ]

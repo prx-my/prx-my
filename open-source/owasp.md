@@ -4,8 +4,9 @@ I worked on scanner correctness, dependency version matching, and the commands d
 
 [Upstream repository](https://github.com/OWASP/cve-lite-cli) · [Back to profile](../README.md#open-source-contributions)
 
-## 35 merged PRs
+## 36 merged PRs
 
+- <a href="https://github.com/OWASP/cve-lite-cli/pull/1754">#1754 perf(website): self-host fonts and shrink images for faster mobile load</a> · 2026-12-04
 - <a href="https://github.com/OWASP/cve-lite-cli/pull/1825">#1825 ci: mark contributors&#x27; new issues `needs triage` (#1669)</a> · 2026-11-27
 - <a href="https://github.com/OWASP/cve-lite-cli/pull/1767">#1767 fix(python): offer a PyPI target when an affected window closes at a pre-release</a> · 2026-11-27
 - <a href="https://github.com/OWASP/cve-lite-cli/pull/1816">#1816 ci: make the PR rules check fail instead of only warning (#1669)</a> · 2026-11-25

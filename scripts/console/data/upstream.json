@@ -1,6 +1,12 @@
 {
   "OWASP/cve-lite-cli": [
     {
+      "number": 1754,
+      "title": "perf(website): self-host fonts and shrink images for faster mobile load",
+      "url": "https://github.com/OWASP/cve-lite-cli/pull/1754",
+      "mergedAt": "2026-12-04T00:33:00Z"
+    },
+    {
       "number": 1825,
       "title": "ci: mark contributors' new issues `needs triage` (#1669)",
       "url": "https://github.com/OWASP/cve-lite-cli/pull/1825",
