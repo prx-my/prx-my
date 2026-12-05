@@ -1,6 +1,12 @@
 {
   "OWASP/cve-lite-cli": [
     {
+      "number": 1777,
+      "title": "test(parsers): pin the Bun path cap with a narrow-waist graph (#1776)",
+      "url": "https://github.com/OWASP/cve-lite-cli/pull/1777",
+      "mergedAt": "2026-12-05T15:50:52Z"
+    },
+    {
       "number": 1754,
       "title": "perf(website): self-host fonts and shrink images for faster mobile load",
       "url": "https://github.com/OWASP/cve-lite-cli/pull/1754",

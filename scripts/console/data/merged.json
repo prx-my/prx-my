@@ -1,5 +1,13 @@
 [
   {
+    "number": 1777,
+    "title": "pin the Bun path cap with a narrow-waist graph",
+    "date": "2026-12-05",
+    "repo": "cve-lite-cli",
+    "owner": "OWASP",
+    "url": "https://github.com/OWASP/cve-lite-cli/pull/1777"
+  },
+  {
     "number": 1754,
     "title": "self-host fonts and shrink images for faster mobile load",
     "date": "2026-12-04",
@@ -38,13 +46,5 @@
     "repo": "cve-lite-cli",
     "owner": "OWASP",
     "url": "https://github.com/OWASP/cve-lite-cli/pull/1676"
-  },
-  {
-    "number": 1715,
-    "title": "let people claim issues they opened",
-    "date": "2026-11-20",
-    "repo": "cve-lite-cli",
-    "owner": "OWASP",
-    "url": "https://github.com/OWASP/cve-lite-cli/pull/1715"
   }
 ]
