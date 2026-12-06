@@ -4,8 +4,9 @@ I worked on scanner correctness, dependency version matching, and the commands d
 
 [Upstream repository](https://github.com/OWASP/cve-lite-cli) · [Back to profile](../README.md#open-source-contributions)
 
-## 37 merged PRs
+## 38 merged PRs
 
+- <a href="https://github.com/OWASP/cve-lite-cli/pull/1748">#1748 ci: tell issue authors they can ask a maintainer when they can&#x27;t claim their own issue (#1669)</a> · 2026-12-06
 - <a href="https://github.com/OWASP/cve-lite-cli/pull/1777">#1777 test(parsers): pin the Bun path cap with a narrow-waist graph (#1776)</a> · 2026-12-05
 - <a href="https://github.com/OWASP/cve-lite-cli/pull/1754">#1754 perf(website): self-host fonts and shrink images for faster mobile load</a> · 2026-12-04
 - <a href="https://github.com/OWASP/cve-lite-cli/pull/1825">#1825 ci: mark contributors&#x27; new issues `needs triage` (#1669)</a> · 2026-11-27

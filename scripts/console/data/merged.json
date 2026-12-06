@@ -1,5 +1,13 @@
 [
   {
+    "number": 1748,
+    "title": "tell issue authors they can ask a maintainer when they can't claim their own issue",
+    "date": "2026-12-06",
+    "repo": "cve-lite-cli",
+    "owner": "OWASP",
+    "url": "https://github.com/OWASP/cve-lite-cli/pull/1748"
+  },
+  {
     "number": 1777,
     "title": "pin the Bun path cap with a narrow-waist graph",
     "date": "2026-12-05",
@@ -38,13 +46,5 @@
     "repo": "cve-lite-cli",
     "owner": "OWASP",
     "url": "https://github.com/OWASP/cve-lite-cli/pull/1816"
-  },
-  {
-    "number": 1676,
-    "title": "close stale pull requests and unanswered issues",
-    "date": "2026-11-21",
-    "repo": "cve-lite-cli",
-    "owner": "OWASP",
-    "url": "https://github.com/OWASP/cve-lite-cli/pull/1676"
   }
 ]
