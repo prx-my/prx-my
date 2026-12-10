@@ -10,11 +10,13 @@ Adapted from Giorgi Kobaidze's profile generator (MIT; see LICENSE and NOTICE).
 """
 
 import datetime
+import html
 import json
 import os
 import pathlib
 import re
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -25,6 +27,8 @@ USER = "prx-my"
 REPOS = ["OWASP/cve-lite-cli", "sugarlabs/musicblocks-v4"]
 DATA = pathlib.Path(__file__).resolve().parent / "data"
 UA = "prx-my-profile-updater"
+GRAPH_URL = "https://github.com/users/{user}/contributions"
+GRAPH_CACHE = "graph.json"
 
 
 def http_json(url, *, headers=None, body=None, timeout=30):
@@ -122,6 +126,71 @@ def streaks(days, today):
     return current, longest
 
 
+def contribution_graph(user, retries=4):
+    """Per-day counts exactly as the public contribution graph renders them.
+
+    The GraphQL contributionCalendar is not the graph: it can lag or drop a
+    contribution (a commit here, a review there), which snaps a live streak to
+    1 even though the graph still shows every day filled. The profile links to
+    the graph, so the graph wins; this parses its cells and tooltips.
+    """
+    req = urllib.request.Request(
+        GRAPH_URL.format(user=user),
+        headers={"User-Agent": UA, "Accept": "text/html"},
+    )
+    page = None
+    for attempt in range(retries + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as response:
+                page = response.read().decode("utf-8", "replace")
+            break
+        except (urllib.error.URLError, urllib.error.HTTPError) as error:
+            if attempt == retries:
+                raise
+            print(f"  graph fetch retry {attempt + 1}: {error}", file=sys.stderr)
+            time.sleep(2 * (attempt + 1))
+
+    tooltips = {
+        match.group(1): html.unescape(re.sub(r"<[^>]+>", "", match.group(2)))
+        for match in re.finditer(
+            r'<tool-tip[^>]*for="([^"]+)"[^>]*>(.*?)</tool-tip>', page, re.S
+        )
+    }
+    days, parsed = {}, 0
+    for cell in re.finditer(r"<td[^>]*>", page):
+        tag = cell.group(0)
+        date = re.search(r'data-date="([^"]+)"', tag)
+        if not date:
+            continue
+        cell_id = re.search(r'id="([^"]+)"', tag)
+        tip = tooltips.get(cell_id.group(1), "") if cell_id else ""
+        match = re.search(r"(No|\d+)\s+contribution", tip)
+        if not match:
+            continue
+        parsed += 1
+        days[datetime.date.fromisoformat(date.group(1))] = (
+            0 if match.group(1) == "No" else int(match.group(1))
+        )
+    if parsed < 300:
+        raise ValueError(f"only {parsed} graph cells parsed")
+    return days
+
+
+def cached_graph():
+    """Last good graph, so a transient HTML failure cannot break the streak."""
+    try:
+        return {
+            datetime.date.fromisoformat(date): count
+            for date, count in load(GRAPH_CACHE, [])
+        }
+    except (TypeError, ValueError):
+        return {}
+
+
+def save_graph(days):
+    save(GRAPH_CACHE, [[day.isoformat(), count] for day, count in sorted(days.items())])
+
+
 def fetch_github(token, today):
     user = graphql(token, PROFILE_QUERY, {"login": USER})["user"]
     years = sorted(user["contributionsCollection"]["contributionYears"])
@@ -129,16 +198,36 @@ def fetch_github(token, today):
         graphql(token, years_query(years), {"login": USER})["user"] if years else {}
     )
 
-    days, commits_all, contributions_all = {}, 0, 0
+    days, commits_all = {}, 0
     for year in years:
         block = year_data[f"y{year}"]
         commits_all += block["totalCommitContributions"]
-        contributions_all += block["contributionCalendar"]["totalContributions"]
         for week in block["contributionCalendar"]["weeks"]:
             for day in week["contributionDays"]:
                 days[datetime.date.fromisoformat(day["date"])] = day["contributionCount"]
 
+    # Overlay the rendered graph's counts. Only the most recent year is
+    # available there, which is exactly where the API drifts; the rest of the
+    # history stays on the API calendar.
+    try:
+        graph = contribution_graph(USER)
+        if max(graph) < today - datetime.timedelta(days=2):
+            raise ValueError(f"graph ends at {max(graph)}")
+        save_graph(graph)
+        days.update(graph)
+    except Exception as error:  # noqa: BLE001 - keep the API calendar
+        previous = cached_graph()
+        if previous:
+            warn(f"Contribution graph unavailable ({error}); reusing last good graph")
+            days.update(previous)
+        else:
+            warn(f"Contribution graph unavailable ({error}); using API calendar")
+
     current, longest = streaks(days, today)
+    contributions_all = sum(days.values())
+    contributions_year = sum(
+        count for day, count in days.items() if day.year == today.year
+    )
     start = today - datetime.timedelta(weeks=52)
     start -= datetime.timedelta(days=(start.weekday() + 1) % 7)
     calendar = [
@@ -171,9 +260,7 @@ def fetch_github(token, today):
         "year": today.year,
         "commits_year": this_year.get("totalCommitContributions", 0),
         "commits_all": commits_all,
-        "contributions_year": this_year.get("contributionCalendar", {}).get(
-            "totalContributions", 0
-        ),
+        "contributions_year": contributions_year,
         "contributions_all": contributions_all,
         "streak_current": current,
         "streak_longest": longest,
