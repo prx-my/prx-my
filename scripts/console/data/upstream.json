@@ -1,6 +1,12 @@
 {
   "OWASP/cve-lite-cli": [
     {
+      "number": 1951,
+      "title": "ci: turn over-limit pull requests into drafts and count every open one (#1832)",
+      "url": "https://github.com/OWASP/cve-lite-cli/pull/1951",
+      "mergedAt": "2026-12-11T12:59:57Z"
+    },
+    {
       "number": 1773,
       "title": "ci: read a claims command from any line of its own (#1765)",
       "url": "https://github.com/OWASP/cve-lite-cli/pull/1773",

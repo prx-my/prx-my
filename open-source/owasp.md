@@ -4,8 +4,9 @@ I worked on scanner correctness, dependency version matching, and the commands d
 
 [Upstream repository](https://github.com/OWASP/cve-lite-cli) · [Back to profile](../README.md#open-source-contributions)
 
-## 39 merged PRs
+## 40 merged PRs
 
+- <a href="https://github.com/OWASP/cve-lite-cli/pull/1951">#1951 ci: turn over-limit pull requests into drafts and count every open one (#1832)</a> · 2026-12-11
 - <a href="https://github.com/OWASP/cve-lite-cli/pull/1773">#1773 ci: read a claims command from any line of its own (#1765)</a> · 2026-12-10
 - <a href="https://github.com/OWASP/cve-lite-cli/pull/1748">#1748 ci: tell issue authors they can ask a maintainer when they can&#x27;t claim their own issue (#1669)</a> · 2026-12-06
 - <a href="https://github.com/OWASP/cve-lite-cli/pull/1777">#1777 test(parsers): pin the Bun path cap with a narrow-waist graph (#1776)</a> · 2026-12-05

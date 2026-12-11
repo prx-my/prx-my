@@ -1,5 +1,13 @@
 [
   {
+    "number": 1951,
+    "title": "turn over-limit pull requests into drafts and count every open one",
+    "date": "2026-12-11",
+    "repo": "cve-lite-cli",
+    "owner": "OWASP",
+    "url": "https://github.com/OWASP/cve-lite-cli/pull/1951"
+  },
+  {
     "number": 1773,
     "title": "read a claims command from any line of its own",
     "date": "2026-12-10",
@@ -38,13 +46,5 @@
     "repo": "cve-lite-cli",
     "owner": "OWASP",
     "url": "https://github.com/OWASP/cve-lite-cli/pull/1825"
-  },
-  {
-    "number": 1767,
-    "title": "offer a PyPI target when an affected window closes at a pre-release",
-    "date": "2026-11-27",
-    "repo": "cve-lite-cli",
-    "owner": "OWASP",
-    "url": "https://github.com/OWASP/cve-lite-cli/pull/1767"
   }
 ]
