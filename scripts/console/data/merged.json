@@ -1,5 +1,13 @@
 [
   {
+    "number": 1773,
+    "title": "read a claims command from any line of its own",
+    "date": "2026-12-10",
+    "repo": "cve-lite-cli",
+    "owner": "OWASP",
+    "url": "https://github.com/OWASP/cve-lite-cli/pull/1773"
+  },
+  {
     "number": 1748,
     "title": "tell issue authors they can ask a maintainer when they can't claim their own issue",
     "date": "2026-12-06",
@@ -38,13 +46,5 @@
     "repo": "cve-lite-cli",
     "owner": "OWASP",
     "url": "https://github.com/OWASP/cve-lite-cli/pull/1767"
-  },
-  {
-    "number": 1816,
-    "title": "make the PR rules check fail instead of only warning",
-    "date": "2026-11-25",
-    "repo": "cve-lite-cli",
-    "owner": "OWASP",
-    "url": "https://github.com/OWASP/cve-lite-cli/pull/1816"
   }
 ]

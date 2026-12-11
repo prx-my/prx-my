@@ -1,6 +1,12 @@
 {
   "OWASP/cve-lite-cli": [
     {
+      "number": 1773,
+      "title": "ci: read a claims command from any line of its own (#1765)",
+      "url": "https://github.com/OWASP/cve-lite-cli/pull/1773",
+      "mergedAt": "2026-12-10T20:28:24Z"
+    },
+    {
       "number": 1748,
       "title": "ci: tell issue authors they can ask a maintainer when they can't claim their own issue (#1669)",
       "url": "https://github.com/OWASP/cve-lite-cli/pull/1748",
