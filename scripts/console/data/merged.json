@@ -1,5 +1,13 @@
 [
   {
+    "number": 2096,
+    "title": "skip selective overrides instead of comparing them with the top-level copy",
+    "date": "2026-12-13",
+    "repo": "cve-lite-cli",
+    "owner": "OWASP",
+    "url": "https://github.com/OWASP/cve-lite-cli/pull/2096"
+  },
+  {
     "number": 1951,
     "title": "turn over-limit pull requests into drafts and count every open one",
     "date": "2026-12-11",
@@ -38,13 +46,5 @@
     "repo": "cve-lite-cli",
     "owner": "OWASP",
     "url": "https://github.com/OWASP/cve-lite-cli/pull/1754"
-  },
-  {
-    "number": 1825,
-    "title": "mark contributors' new issues `needs triage`",
-    "date": "2026-11-27",
-    "repo": "cve-lite-cli",
-    "owner": "OWASP",
-    "url": "https://github.com/OWASP/cve-lite-cli/pull/1825"
   }
 ]

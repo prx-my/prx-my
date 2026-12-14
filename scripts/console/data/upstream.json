@@ -1,6 +1,12 @@
 {
   "OWASP/cve-lite-cli": [
     {
+      "number": 2096,
+      "title": "fix(oa004): skip selective overrides instead of comparing them with the top-level copy",
+      "url": "https://github.com/OWASP/cve-lite-cli/pull/2096",
+      "mergedAt": "2026-12-13T22:40:26Z"
+    },
+    {
       "number": 1951,
       "title": "ci: turn over-limit pull requests into drafts and count every open one (#1832)",
       "url": "https://github.com/OWASP/cve-lite-cli/pull/1951",
