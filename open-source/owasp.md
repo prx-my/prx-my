@@ -4,8 +4,9 @@ I worked on scanner correctness, dependency version matching, and the commands d
 
 [Upstream repository](https://github.com/OWASP/cve-lite-cli) · [Back to profile](../README.md#open-source-contributions)
 
-## 41 merged PRs
+## 42 merged PRs
 
+- <a href="https://github.com/OWASP/cve-lite-cli/pull/2097">#2097 fix(oa004): check the &quot;.&quot; pin of npm object-form overrides</a> · 2026-12-14
 - <a href="https://github.com/OWASP/cve-lite-cli/pull/2096">#2096 fix(oa004): skip selective overrides instead of comparing them with the top-level copy</a> · 2026-12-13
 - <a href="https://github.com/OWASP/cve-lite-cli/pull/1951">#1951 ci: turn over-limit pull requests into drafts and count every open one (#1832)</a> · 2026-12-11
 - <a href="https://github.com/OWASP/cve-lite-cli/pull/1773">#1773 ci: read a claims command from any line of its own (#1765)</a> · 2026-12-10

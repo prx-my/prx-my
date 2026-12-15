@@ -1,6 +1,12 @@
 {
   "OWASP/cve-lite-cli": [
     {
+      "number": 2097,
+      "title": "fix(oa004): check the \".\" pin of npm object-form overrides",
+      "url": "https://github.com/OWASP/cve-lite-cli/pull/2097",
+      "mergedAt": "2026-12-14T17:15:46Z"
+    },
+    {
       "number": 2096,
       "title": "fix(oa004): skip selective overrides instead of comparing them with the top-level copy",
       "url": "https://github.com/OWASP/cve-lite-cli/pull/2096",

@@ -1,5 +1,13 @@
 [
   {
+    "number": 2097,
+    "title": "check the \".\" pin of npm object-form overrides",
+    "date": "2026-12-14",
+    "repo": "cve-lite-cli",
+    "owner": "OWASP",
+    "url": "https://github.com/OWASP/cve-lite-cli/pull/2097"
+  },
+  {
     "number": 2096,
     "title": "skip selective overrides instead of comparing them with the top-level copy",
     "date": "2026-12-13",
@@ -38,13 +46,5 @@
     "repo": "cve-lite-cli",
     "owner": "OWASP",
     "url": "https://github.com/OWASP/cve-lite-cli/pull/1777"
-  },
-  {
-    "number": 1754,
-    "title": "self-host fonts and shrink images for faster mobile load",
-    "date": "2026-12-04",
-    "repo": "cve-lite-cli",
-    "owner": "OWASP",
-    "url": "https://github.com/OWASP/cve-lite-cli/pull/1754"
   }
 ]
