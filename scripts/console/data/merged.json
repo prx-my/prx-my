@@ -1,5 +1,13 @@
 [
   {
+    "number": 1805,
+    "title": "resolve workspace members from transitive dependency paths",
+    "date": "2026-12-15",
+    "repo": "cve-lite-cli",
+    "owner": "OWASP",
+    "url": "https://github.com/OWASP/cve-lite-cli/pull/1805"
+  },
+  {
     "number": 2097,
     "title": "check the \".\" pin of npm object-form overrides",
     "date": "2026-12-14",
@@ -38,13 +46,5 @@
     "repo": "cve-lite-cli",
     "owner": "OWASP",
     "url": "https://github.com/OWASP/cve-lite-cli/pull/1748"
-  },
-  {
-    "number": 1777,
-    "title": "pin the Bun path cap with a narrow-waist graph",
-    "date": "2026-12-05",
-    "repo": "cve-lite-cli",
-    "owner": "OWASP",
-    "url": "https://github.com/OWASP/cve-lite-cli/pull/1777"
   }
 ]

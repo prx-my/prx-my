@@ -1,6 +1,12 @@
 {
   "OWASP/cve-lite-cli": [
     {
+      "number": 1805,
+      "title": "fix: resolve workspace members from transitive dependency paths",
+      "url": "https://github.com/OWASP/cve-lite-cli/pull/1805",
+      "mergedAt": "2026-12-15T17:12:01Z"
+    },
+    {
       "number": 2097,
       "title": "fix(oa004): check the \".\" pin of npm object-form overrides",
       "url": "https://github.com/OWASP/cve-lite-cli/pull/2097",

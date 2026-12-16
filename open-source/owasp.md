@@ -4,8 +4,9 @@ I worked on scanner correctness, dependency version matching, and the commands d
 
 [Upstream repository](https://github.com/OWASP/cve-lite-cli) · [Back to profile](../README.md#open-source-contributions)
 
-## 42 merged PRs
+## 43 merged PRs
 
+- <a href="https://github.com/OWASP/cve-lite-cli/pull/1805">#1805 fix: resolve workspace members from transitive dependency paths</a> · 2026-12-15
 - <a href="https://github.com/OWASP/cve-lite-cli/pull/2097">#2097 fix(oa004): check the &quot;.&quot; pin of npm object-form overrides</a> · 2026-12-14
 - <a href="https://github.com/OWASP/cve-lite-cli/pull/2096">#2096 fix(oa004): skip selective overrides instead of comparing them with the top-level copy</a> · 2026-12-13
 - <a href="https://github.com/OWASP/cve-lite-cli/pull/1951">#1951 ci: turn over-limit pull requests into drafts and count every open one (#1832)</a> · 2026-12-11
