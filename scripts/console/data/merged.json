@@ -1,5 +1,13 @@
 [
   {
+    "number": 1860,
+    "title": "don't trust a bun.lock version label that package.json contradicts",
+    "date": "2026-12-16",
+    "repo": "cve-lite-cli",
+    "owner": "OWASP",
+    "url": "https://github.com/OWASP/cve-lite-cli/pull/1860"
+  },
+  {
     "number": 1805,
     "title": "resolve workspace members from transitive dependency paths",
     "date": "2026-12-15",
@@ -38,13 +46,5 @@
     "repo": "cve-lite-cli",
     "owner": "OWASP",
     "url": "https://github.com/OWASP/cve-lite-cli/pull/1773"
-  },
-  {
-    "number": 1748,
-    "title": "tell issue authors they can ask a maintainer when they can't claim their own issue",
-    "date": "2026-12-06",
-    "repo": "cve-lite-cli",
-    "owner": "OWASP",
-    "url": "https://github.com/OWASP/cve-lite-cli/pull/1748"
   }
 ]

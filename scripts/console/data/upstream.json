@@ -1,6 +1,12 @@
 {
   "OWASP/cve-lite-cli": [
     {
+      "number": 1860,
+      "title": "fix(parsers): don't trust a bun.lock version label that package.json contradicts (#1831)",
+      "url": "https://github.com/OWASP/cve-lite-cli/pull/1860",
+      "mergedAt": "2026-12-16T10:43:40Z"
+    },
+    {
       "number": 1805,
       "title": "fix: resolve workspace members from transitive dependency paths",
       "url": "https://github.com/OWASP/cve-lite-cli/pull/1805",

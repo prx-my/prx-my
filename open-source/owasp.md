@@ -4,8 +4,9 @@ I worked on scanner correctness, dependency version matching, and the commands d
 
 [Upstream repository](https://github.com/OWASP/cve-lite-cli) · [Back to profile](../README.md#open-source-contributions)
 
-## 43 merged PRs
+## 44 merged PRs
 
+- <a href="https://github.com/OWASP/cve-lite-cli/pull/1860">#1860 fix(parsers): don&#x27;t trust a bun.lock version label that package.json contradicts (#1831)</a> · 2026-12-16
 - <a href="https://github.com/OWASP/cve-lite-cli/pull/1805">#1805 fix: resolve workspace members from transitive dependency paths</a> · 2026-12-15
 - <a href="https://github.com/OWASP/cve-lite-cli/pull/2097">#2097 fix(oa004): check the &quot;.&quot; pin of npm object-form overrides</a> · 2026-12-14
 - <a href="https://github.com/OWASP/cve-lite-cli/pull/2096">#2096 fix(oa004): skip selective overrides instead of comparing them with the top-level copy</a> · 2026-12-13
