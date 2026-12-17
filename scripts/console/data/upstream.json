@@ -1,6 +1,12 @@
 {
   "OWASP/cve-lite-cli": [
     {
+      "number": 2164,
+      "title": "perf(website): preload the self-hosted fonts and ship a square favicon",
+      "url": "https://github.com/OWASP/cve-lite-cli/pull/2164",
+      "mergedAt": "2026-12-17T10:50:45Z"
+    },
+    {
       "number": 1860,
       "title": "fix(parsers): don't trust a bun.lock version label that package.json contradicts (#1831)",
       "url": "https://github.com/OWASP/cve-lite-cli/pull/1860",
