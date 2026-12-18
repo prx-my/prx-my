@@ -1,5 +1,13 @@
 [
   {
+    "number": 2237,
+    "title": "accessibility fixes for the homepage and docs links",
+    "date": "2026-12-18",
+    "repo": "cve-lite-cli",
+    "owner": "OWASP",
+    "url": "https://github.com/OWASP/cve-lite-cli/pull/2237"
+  },
+  {
     "number": 2164,
     "title": "preload the self-hosted fonts and ship a square favicon",
     "date": "2026-12-17",
@@ -38,13 +46,5 @@
     "repo": "cve-lite-cli",
     "owner": "OWASP",
     "url": "https://github.com/OWASP/cve-lite-cli/pull/2096"
-  },
-  {
-    "number": 1951,
-    "title": "turn over-limit pull requests into drafts and count every open one",
-    "date": "2026-12-11",
-    "repo": "cve-lite-cli",
-    "owner": "OWASP",
-    "url": "https://github.com/OWASP/cve-lite-cli/pull/1951"
   }
 ]

@@ -1,6 +1,12 @@
 {
   "OWASP/cve-lite-cli": [
     {
+      "number": 2237,
+      "title": "fix(website): accessibility fixes for the homepage and docs links",
+      "url": "https://github.com/OWASP/cve-lite-cli/pull/2237",
+      "mergedAt": "2026-12-18T17:29:02Z"
+    },
+    {
       "number": 2164,
       "title": "perf(website): preload the self-hosted fonts and ship a square favicon",
       "url": "https://github.com/OWASP/cve-lite-cli/pull/2164",
