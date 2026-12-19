@@ -4,8 +4,9 @@ I worked on scanner correctness, dependency version matching, and the commands d
 
 [Upstream repository](https://github.com/OWASP/cve-lite-cli) · [Back to profile](../README.md#open-source-contributions)
 
-## 46 merged PRs
+## 47 merged PRs
 
+- <a href="https://github.com/OWASP/cve-lite-cli/pull/2243">#2243 docs(website): update the output walkthrough to what the CLI prints today</a> · 2026-12-19
 - <a href="https://github.com/OWASP/cve-lite-cli/pull/2237">#2237 fix(website): accessibility fixes for the homepage and docs links</a> · 2026-12-18
 - <a href="https://github.com/OWASP/cve-lite-cli/pull/2164">#2164 perf(website): preload the self-hosted fonts and ship a square favicon</a> · 2026-12-17
 - <a href="https://github.com/OWASP/cve-lite-cli/pull/1860">#1860 fix(parsers): don&#x27;t trust a bun.lock version label that package.json contradicts (#1831)</a> · 2026-12-16

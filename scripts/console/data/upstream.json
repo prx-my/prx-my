@@ -1,6 +1,12 @@
 {
   "OWASP/cve-lite-cli": [
     {
+      "number": 2243,
+      "title": "docs(website): update the output walkthrough to what the CLI prints today",
+      "url": "https://github.com/OWASP/cve-lite-cli/pull/2243",
+      "mergedAt": "2026-12-19T11:33:54Z"
+    },
+    {
       "number": 2237,
       "title": "fix(website): accessibility fixes for the homepage and docs links",
       "url": "https://github.com/OWASP/cve-lite-cli/pull/2237",

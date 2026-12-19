@@ -1,5 +1,13 @@
 [
   {
+    "number": 2243,
+    "title": "update the output walkthrough to what the CLI prints today",
+    "date": "2026-12-19",
+    "repo": "cve-lite-cli",
+    "owner": "OWASP",
+    "url": "https://github.com/OWASP/cve-lite-cli/pull/2243"
+  },
+  {
     "number": 2237,
     "title": "accessibility fixes for the homepage and docs links",
     "date": "2026-12-18",
@@ -38,13 +46,5 @@
     "repo": "cve-lite-cli",
     "owner": "OWASP",
     "url": "https://github.com/OWASP/cve-lite-cli/pull/2097"
-  },
-  {
-    "number": 2096,
-    "title": "skip selective overrides instead of comparing them with the top-level copy",
-    "date": "2026-12-13",
-    "repo": "cve-lite-cli",
-    "owner": "OWASP",
-    "url": "https://github.com/OWASP/cve-lite-cli/pull/2096"
   }
 ]
