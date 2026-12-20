@@ -5,7 +5,7 @@
   "prs_merged": 319,
   "stars": 1,
   "forks": 1,
-  "repo_count": 23,
+  "repo_count": 24,
   "repo_stars": {
     "Samadhaan-setu": 0,
     "aidwatch-chain": 0,
@@ -29,7 +29,8 @@
     "website-pitch-deck": 0,
     "laughing-engine": 0,
     "mafia-ci": 0,
-    "mdutils-mafia": 0
+    "mdutils-mafia": 0,
+    "second-opinion": 0
   },
   "languages": {
     "TypeScript": 4653315,
@@ -39,7 +40,7 @@
     "JavaScript": 451365,
     "Astro": 58076,
     "Java": 35695,
-    "Shell": 23018,
+    "Shell": 31397,
     "PHP": 11158,
     "Dockerfile": 9733,
     "PLpgSQL": 7826,
@@ -48,15 +49,15 @@
     "Liquid": 484
   },
   "year": 2026,
-  "commits_year": 1576,
-  "commits_all": 1646,
-  "contributions_year": 2497,
-  "contributions_all": 2572,
+  "commits_year": 1604,
+  "commits_all": 1674,
+  "contributions_year": 2526,
+  "contributions_all": 2601,
   "streak_current": 167,
   "streak_longest": 167,
   "hackathon_wins": 2,
   "updated": "2026-12-20",
-  "public_repos": 54,
+  "public_repos": 55,
   "upstream_merged": 54,
   "first_merged": "2026-06-28",
   "upstream_owasp": 48,
