@@ -291,6 +291,12 @@
   ],
   "sugarlabs/musicblocks-v4": [
     {
+      "number": 1045,
+      "title": "#1023 | feat(masonry): add IndexedDB project storage",
+      "url": "https://github.com/sugarlabs/musicblocks-v4/pull/1045",
+      "mergedAt": "2026-12-20T17:02:02Z"
+    },
+    {
       "number": 942,
       "title": "#936 | refactor(masonry): share the drag trailing-click suppression guard",
       "url": "https://github.com/sugarlabs/musicblocks-v4/pull/942",

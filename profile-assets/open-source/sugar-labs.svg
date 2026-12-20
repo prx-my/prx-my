@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="565" height="724"
     viewBox="0 0 565 724" role="img" aria-labelledby="title description">
   <title id="title">Sugar Labs GPU fan</title>
-  <desc id="description">5 merged pull requests.</desc>
+  <desc id="description">6 merged pull requests.</desc>
   <style>
     .animated-fan { display: none; }
     @media (prefers-reduced-motion: no-preference) and (min-width: 180px) {
@@ -25,5 +25,14 @@
       </g>
     </g>
     <g clip-path="url(#hub)"><use href="#art"/></g>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700">
+  <g clip-path="url(#hub-interior)">
+    <circle cx="281" cy="339" r="45" fill="#fff2d1"/>
+    <text x="281" y="339" dy=".35em" text-anchor="middle"
+      fill="#11299e" font-size="64">6</text>
+  </g>
+  <g clip-path="url(#pr-number)"><use href="#art" x="-150"/></g>
+  <text x="281" y="583" fill="#fff2d1" font-size="24.8276">#1045</text>
   </g>
 </svg>

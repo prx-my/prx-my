@@ -4,8 +4,9 @@ I worked on editing the visual workspace, including block duplication, selection
 
 [Upstream repository](https://github.com/sugarlabs/musicblocks-v4) · [Back to profile](../README.md#open-source-contributions)
 
-## 5 merged PRs
+## 6 merged PRs
 
+- <a href="https://github.com/sugarlabs/musicblocks-v4/pull/1045">#1045 #1023 | feat(masonry): add IndexedDB project storage</a> · 2026-12-20
 - <a href="https://github.com/sugarlabs/musicblocks-v4/pull/942">#942 #936 | refactor(masonry): share the drag trailing-click suppression guard</a> · 2026-10-08
 - <a href="https://github.com/sugarlabs/musicblocks-v4/pull/919">#919 #870 | fix(masonry): clear and toggle brick selection on press</a> · 2026-10-05
 - <a href="https://github.com/sugarlabs/musicblocks-v4/pull/871">#871 #868 | fix(masonry): separate drag and click selection</a> · 2026-09-28

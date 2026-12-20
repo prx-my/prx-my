@@ -8,6 +8,14 @@
     "url": "https://github.com/OWASP/cve-lite-cli/pull/2242"
   },
   {
+    "number": 1045,
+    "title": "#1023 | feat(masonry): add IndexedDB project storage",
+    "date": "2026-12-20",
+    "repo": "musicblocks-v4",
+    "owner": "sugarlabs",
+    "url": "https://github.com/sugarlabs/musicblocks-v4/pull/1045"
+  },
+  {
     "number": 2243,
     "title": "update the output walkthrough to what the CLI prints today",
     "date": "2026-12-19",
@@ -38,13 +46,5 @@
     "repo": "cve-lite-cli",
     "owner": "OWASP",
     "url": "https://github.com/OWASP/cve-lite-cli/pull/1860"
-  },
-  {
-    "number": 1805,
-    "title": "resolve workspace members from transitive dependency paths",
-    "date": "2026-12-15",
-    "repo": "cve-lite-cli",
-    "owner": "OWASP",
-    "url": "https://github.com/OWASP/cve-lite-cli/pull/1805"
   }
 ]
