@@ -1,5 +1,13 @@
 [
   {
+    "number": 2242,
+    "title": "keep flag names on one line in docs tables",
+    "date": "2026-12-20",
+    "repo": "cve-lite-cli",
+    "owner": "OWASP",
+    "url": "https://github.com/OWASP/cve-lite-cli/pull/2242"
+  },
+  {
     "number": 2243,
     "title": "update the output walkthrough to what the CLI prints today",
     "date": "2026-12-19",
@@ -38,13 +46,5 @@
     "repo": "cve-lite-cli",
     "owner": "OWASP",
     "url": "https://github.com/OWASP/cve-lite-cli/pull/1805"
-  },
-  {
-    "number": 2097,
-    "title": "check the \".\" pin of npm object-form overrides",
-    "date": "2026-12-14",
-    "repo": "cve-lite-cli",
-    "owner": "OWASP",
-    "url": "https://github.com/OWASP/cve-lite-cli/pull/2097"
   }
 ]

@@ -1,8 +1,8 @@
 {
   "created_at": "2025-06-28T04:35:57Z",
   "followers": 47,
-  "prs": 363,
-  "prs_merged": 315,
+  "prs": 364,
+  "prs_merged": 318,
   "stars": 1,
   "forks": 1,
   "repo_count": 23,
@@ -32,11 +32,11 @@
     "mdutils-mafia": 0
   },
   "languages": {
-    "TypeScript": 4564647,
+    "TypeScript": 4653315,
     "HTML": 2179322,
     "Python": 1664292,
     "CSS": 458870,
-    "JavaScript": 451355,
+    "JavaScript": 451365,
     "Astro": 58076,
     "Java": 35695,
     "Shell": 23018,
@@ -48,17 +48,17 @@
     "Liquid": 484
   },
   "year": 2026,
-  "commits_year": 1563,
-  "commits_all": 1633,
-  "contributions_year": 2462,
-  "contributions_all": 2537,
+  "commits_year": 1575,
+  "commits_all": 1645,
+  "contributions_year": 2494,
+  "contributions_all": 2569,
   "streak_current": 167,
   "streak_longest": 167,
   "hackathon_wins": 2,
   "updated": "2026-12-20",
   "public_repos": 54,
-  "upstream_merged": 52,
+  "upstream_merged": 53,
   "first_merged": "2026-06-28",
-  "upstream_owasp": 47,
+  "upstream_owasp": 48,
   "upstream_sugar": 5
 }

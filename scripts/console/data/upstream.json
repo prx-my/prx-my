@@ -1,6 +1,12 @@
 {
   "OWASP/cve-lite-cli": [
     {
+      "number": 2242,
+      "title": "fix(website): keep flag names on one line in docs tables",
+      "url": "https://github.com/OWASP/cve-lite-cli/pull/2242",
+      "mergedAt": "2026-12-20T11:15:45Z"
+    },
+    {
       "number": 2243,
       "title": "docs(website): update the output walkthrough to what the CLI prints today",
       "url": "https://github.com/OWASP/cve-lite-cli/pull/2243",
