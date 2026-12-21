@@ -4,8 +4,9 @@ I worked on scanner correctness, dependency version matching, and the commands d
 
 [Upstream repository](https://github.com/OWASP/cve-lite-cli) · [Back to profile](../README.md#open-source-contributions)
 
-## 48 merged PRs
+## 49 merged PRs
 
+- <a href="https://github.com/OWASP/cve-lite-cli/pull/2234">#2234 fix(bun): note what `bun update` does on Bun 1.3 and skip it in --fix there</a> · 2026-12-21
 - <a href="https://github.com/OWASP/cve-lite-cli/pull/2242">#2242 fix(website): keep flag names on one line in docs tables</a> · 2026-12-20
 - <a href="https://github.com/OWASP/cve-lite-cli/pull/2243">#2243 docs(website): update the output walkthrough to what the CLI prints today</a> · 2026-12-19
 - <a href="https://github.com/OWASP/cve-lite-cli/pull/2237">#2237 fix(website): accessibility fixes for the homepage and docs links</a> · 2026-12-18
