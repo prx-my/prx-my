@@ -1,5 +1,13 @@
 [
   {
+    "number": 2322,
+    "title": "skip a within-range refresh the project's own override pins",
+    "date": "2026-12-22",
+    "repo": "cve-lite-cli",
+    "owner": "OWASP",
+    "url": "https://github.com/OWASP/cve-lite-cli/pull/2322"
+  },
+  {
     "number": 2245,
     "title": "list every case study on the index and add Docusaurus to the sidebar",
     "date": "2026-12-22",
@@ -38,13 +46,5 @@
     "repo": "cve-lite-cli",
     "owner": "OWASP",
     "url": "https://github.com/OWASP/cve-lite-cli/pull/2243"
-  },
-  {
-    "number": 2237,
-    "title": "accessibility fixes for the homepage and docs links",
-    "date": "2026-12-18",
-    "repo": "cve-lite-cli",
-    "owner": "OWASP",
-    "url": "https://github.com/OWASP/cve-lite-cli/pull/2237"
   }
 ]
