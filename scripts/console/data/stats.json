@@ -33,10 +33,10 @@
     "second-opinion": 0
   },
   "languages": {
-    "TypeScript": 4980488,
-    "HTML": 2384927,
+    "TypeScript": 4997236,
+    "HTML": 4855063,
     "Python": 1664292,
-    "CSS": 472970,
+    "CSS": 472998,
     "JavaScript": 461271,
     "Astro": 58076,
     "Java": 35695,
@@ -49,10 +49,10 @@
     "Liquid": 484
   },
   "year": 2026,
-  "commits_year": 1627,
-  "commits_all": 1697,
-  "contributions_year": 2583,
-  "contributions_all": 2658,
+  "commits_year": 1633,
+  "commits_all": 1703,
+  "contributions_year": 2589,
+  "contributions_all": 2664,
   "streak_current": 169,
   "streak_longest": 169,
   "hackathon_wins": 2,
