@@ -1,6 +1,12 @@
 {
   "OWASP/cve-lite-cli": [
     {
+      "number": 2286,
+      "title": "fix(usage): keep malicious packages under --only-used",
+      "url": "https://github.com/OWASP/cve-lite-cli/pull/2286",
+      "mergedAt": "2026-12-23T10:49:06Z"
+    },
+    {
       "number": 2322,
       "title": "fix(remediation): skip a within-range refresh the project's own override pins",
       "url": "https://github.com/OWASP/cve-lite-cli/pull/2322",

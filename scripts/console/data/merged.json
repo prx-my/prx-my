@@ -1,5 +1,13 @@
 [
   {
+    "number": 2286,
+    "title": "keep malicious packages under --only-used",
+    "date": "2026-12-23",
+    "repo": "cve-lite-cli",
+    "owner": "OWASP",
+    "url": "https://github.com/OWASP/cve-lite-cli/pull/2286"
+  },
+  {
     "number": 2322,
     "title": "skip a within-range refresh the project's own override pins",
     "date": "2026-12-22",
@@ -38,13 +46,5 @@
     "repo": "musicblocks-v4",
     "owner": "sugarlabs",
     "url": "https://github.com/sugarlabs/musicblocks-v4/pull/1045"
-  },
-  {
-    "number": 2243,
-    "title": "update the output walkthrough to what the CLI prints today",
-    "date": "2026-12-19",
-    "repo": "cve-lite-cli",
-    "owner": "OWASP",
-    "url": "https://github.com/OWASP/cve-lite-cli/pull/2243"
   }
 ]
