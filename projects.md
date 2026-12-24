@@ -7,6 +7,7 @@
 Dependency vulnerability scanner.
 
 - Fixed a scan limit that could silently hide vulnerability findings.
+- Reported 7 published security advisories.
 
 ## EcoAudit <!-- ecoaudit -->
 
