@@ -1,5 +1,13 @@
 [
   {
+    "number": 2367,
+    "title": "clear a stale delta comment and compare a PR with the right base",
+    "date": "2026-12-25",
+    "repo": "cve-lite-cli",
+    "owner": "OWASP",
+    "url": "https://github.com/OWASP/cve-lite-cli/pull/2367"
+  },
+  {
     "number": 2286,
     "title": "keep malicious packages under --only-used",
     "date": "2026-12-23",
@@ -38,13 +46,5 @@
     "repo": "cve-lite-cli",
     "owner": "OWASP",
     "url": "https://github.com/OWASP/cve-lite-cli/pull/2242"
-  },
-  {
-    "number": 1045,
-    "title": "#1023 | feat(masonry): add IndexedDB project storage",
-    "date": "2026-12-20",
-    "repo": "musicblocks-v4",
-    "owner": "sugarlabs",
-    "url": "https://github.com/sugarlabs/musicblocks-v4/pull/1045"
   }
 ]

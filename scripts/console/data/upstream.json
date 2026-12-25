@@ -1,6 +1,12 @@
 {
   "OWASP/cve-lite-cli": [
     {
+      "number": 2367,
+      "title": "fix(action): clear a stale delta comment and compare a PR with the right base",
+      "url": "https://github.com/OWASP/cve-lite-cli/pull/2367",
+      "mergedAt": "2026-12-25T15:42:45Z"
+    },
+    {
       "number": 2286,
       "title": "fix(usage): keep malicious packages under --only-used",
       "url": "https://github.com/OWASP/cve-lite-cli/pull/2286",
