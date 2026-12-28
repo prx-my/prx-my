@@ -1,5 +1,13 @@
 [
   {
+    "number": 2288,
+    "title": "report folders without a lockfile next to a single nested lockfile",
+    "date": "2026-12-28",
+    "repo": "cve-lite-cli",
+    "owner": "OWASP",
+    "url": "https://github.com/OWASP/cve-lite-cli/pull/2288"
+  },
+  {
     "number": 2367,
     "title": "clear a stale delta comment and compare a PR with the right base",
     "date": "2026-12-25",
@@ -38,13 +46,5 @@
     "repo": "cve-lite-cli",
     "owner": "OWASP",
     "url": "https://github.com/OWASP/cve-lite-cli/pull/2234"
-  },
-  {
-    "number": 2242,
-    "title": "keep flag names on one line in docs tables",
-    "date": "2026-12-20",
-    "repo": "cve-lite-cli",
-    "owner": "OWASP",
-    "url": "https://github.com/OWASP/cve-lite-cli/pull/2242"
   }
 ]

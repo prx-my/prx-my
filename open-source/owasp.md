@@ -4,8 +4,9 @@ I worked on scanner correctness, dependency version matching, and the commands d
 
 [Upstream repository](https://github.com/OWASP/cve-lite-cli) · [Back to profile](../README.md#open-source-contributions)
 
-## 53 merged PRs
+## 54 merged PRs
 
+- <a href="https://github.com/OWASP/cve-lite-cli/pull/2288">#2288 fix(parsers): report folders without a lockfile next to a single nested lockfile</a> · 2026-12-28
 - <a href="https://github.com/OWASP/cve-lite-cli/pull/2367">#2367 fix(action): clear a stale delta comment and compare a PR with the right base</a> · 2026-12-25
 - <a href="https://github.com/OWASP/cve-lite-cli/pull/2286">#2286 fix(usage): keep malicious packages under --only-used</a> · 2026-12-23
 - <a href="https://github.com/OWASP/cve-lite-cli/pull/2322">#2322 fix(remediation): skip a within-range refresh the project&#x27;s own override pins</a> · 2026-12-22
