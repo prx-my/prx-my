@@ -1843,15 +1843,15 @@
     <g transform="translate(582.769 309) rotate(75)">
       <use href="#fan" class="fan-rotor fan-level-4" fill="#d2ed45" opacity="1"/>
     </g></g>
-<g><title>Dec 30, 2026: 3 contributions</title>
-    <rect x="574.769" y="322" width="16" height="16" rx="2" fill="#828fe0"/>
-    <g transform="translate(582.769 330) rotate(33)">
-      <use href="#fan" class="fan-rotor fan-level-2" fill="#101d78" opacity="1"/>
+<g><title>Dec 30, 2026: 2 contributions</title>
+    <rect x="574.769" y="322" width="16" height="16" rx="2" fill="#b8bce5"/>
+    <g transform="translate(582.769 330) rotate(12)">
+      <use href="#fan" class="fan-rotor fan-level-1" fill="#12249e" opacity="1"/>
     </g></g>
-<g><title>Dec 31, 2026: 0 contributions</title>
-    <rect x="574.769" y="343" width="16" height="16" rx="2" fill="#e9dcc2"/>
-    <g transform="translate(582.769 351) rotate(0)">
-      <use href="#fan" fill="#12249e" opacity=".22"/>
+<g><title>Dec 31, 2026: 1 contributions</title>
+    <rect x="574.769" y="343" width="16" height="16" rx="2" fill="#b8bce5"/>
+    <g transform="translate(582.769 351) rotate(12)">
+      <use href="#fan" class="fan-rotor fan-level-1" fill="#12249e" opacity="1"/>
     </g></g>
 <rect x="574.769" y="364" width="16" height="16" rx="2" fill="none" stroke="#12249e" stroke-opacity=".22"/>
 <rect x="574.769" y="385" width="16" height="16" rx="2" fill="none" stroke="#12249e" stroke-opacity=".22"/>
